@@ -1,0 +1,14 @@
+/* Estilos propios de la vista AdminUsuarios */
+
+.txtUsuarios {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.tablaUsuarios th {
+    color: var(--verde-oscuro);
+}
+
+.tablaUsuarios select {
+    max-width: 180px;
+}

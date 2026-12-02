@@ -1,0 +1,11 @@
+/* Estilos propios de la vista MisPedidos */
+
+.txtPedidos {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.tarjetaPedido .card-header {
+    background-color: #eef6f0;
+    color: var(--verde-oscuro);
+}
