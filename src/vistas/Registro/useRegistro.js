@@ -1,4 +1,4 @@
-// Crea la cuenta en el backend (POST /api/v1/auth/registro) con las reglas del cliente.
+// Crea la cuenta en el backend (POST /api/v1/auth/registro) con las reglas del cliente
 
 import { useState } from "react";
 import { useFormulario } from "../../utilidades/useFormulario";
@@ -10,7 +10,7 @@ import {
 } from "../../utilidades/validaciones";
 import { useSesion } from "../../contexto/SesionContext";
 
-// Cada regla recibe tambien todos los valores (para comparar la confirmacion).
+// Cada regla recibe tambien todos los valores (para comparar la confirmacion)
 const REGLAS = {
     nombres: (valor) => validarTexto(valor, "tu nombre", 50),
     apellidos: (valor) => validarTexto(valor, "tus apellidos", 100),

@@ -1,4 +1,4 @@
-// Lista usuarios, cambia roles y elimina cuentas (solo ADMINISTRADOR).
+// Lista usuarios, cambia roles y elimina cuentas (solo ADMINISTRADOR)
 
 import { useCallback, useEffect, useState } from "react";
 import { usuariosApi } from "../../servicios/huertoApi";
@@ -48,7 +48,7 @@ export function useAdminUsuarios() {
         }
     }
 
-    // El administrador no puede cambiar ni borrar su propia cuenta.
+    // El administrador no puede cambiar ni borrar su propia cuenta
     function esMiCuenta(cuenta) {
         return yo?.correo?.toLowerCase() === cuenta.correo.toLowerCase();
     }

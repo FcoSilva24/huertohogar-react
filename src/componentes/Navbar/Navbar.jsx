@@ -1,4 +1,4 @@
-// Menu de la app. Cada enlace dice quien puede verlo.
+// Menu de la app; cada enlace dice quien puede verlo
 
 import { useState } from "react";
 import { NavLink, Link, useNavigate } from "react-router-dom";
@@ -6,7 +6,7 @@ import { useCarritoContexto } from "../../contexto/CarritoContext";
 import { useSesion, ROLES } from "../../contexto/SesionContext";
 import "./Navbar.css";
 
-// Enlaces del menu y quien puede ver cada uno.
+// Enlaces del menu y quien puede ver cada uno
 const ENLACES = [
     { ruta: "/", texto: "Home", tienda: true },
     { ruta: "/catalogo", texto: "Catalogo", tienda: true },
@@ -19,9 +19,9 @@ const ENLACES = [
     { ruta: "/registro", texto: "Registrate", soloInvitado: true }
 ];
 
-// Decide si el usuario actual puede ver el enlace.
+// Decide si el usuario actual puede ver el enlace
 export function puedeVerEnlace(enlace, usuario) {
-    // El vendedor solo ve productos y pedidos, no la tienda.
+    // El vendedor solo ve productos y pedidos, no la tienda
     if (enlace.tienda && usuario?.rol === ROLES.VENDEDOR) {
         return false;
     }

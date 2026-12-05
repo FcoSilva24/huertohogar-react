@@ -1,4 +1,4 @@
-// CRUD desde el panel: listar, crear (POST), editar (PUT) y eliminar (DELETE).
+// CRUD desde el panel: listar, crear (POST), editar (PUT) y eliminar (DELETE)
 
 import { useEffect, useState } from "react";
 import { useProductos } from "../../utilidades/useProductos";
@@ -32,13 +32,13 @@ export function useAdminProductos() {
     const formulario = useFormulario(VALORES_INICIALES, REGLAS);
 
     const [categorias, setCategorias] = useState([]);
-    // null = creando; un codigo = editando ese producto.
+    // null = creando; un codigo = editando ese producto
     const [codigoEditando, setCodigoEditando] = useState(null);
     const [porEliminar, setPorEliminar] = useState(null);
     const [aviso, setAviso] = useState(null);
     const [guardando, setGuardando] = useState(false);
 
-    // Solo el ADMINISTRADOR crea, edita y elimina.
+    // Solo el ADMINISTRADOR crea, edita y elimina
     const puedeEditar = tieneRol(ROLES.ADMIN);
 
     useEffect(() => {

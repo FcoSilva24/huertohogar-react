@@ -1,4 +1,4 @@
-// Trae el catalogo del backend: productos, cargando y error.
+// Trae el catalogo del backend: productos, cargando y error
 
 import { useCallback, useEffect, useState } from "react";
 import { productosApi } from "../servicios/huertoApi";
@@ -20,7 +20,7 @@ export function useProductos() {
         }
     }, []);
 
-    // useEffect: pide los productos al montar la vista.
+    // useEffect: pide los productos al montar la vista
     useEffect(() => {
         recargar();
     }, [recargar]);

@@ -1,4 +1,4 @@
-// Carrito global (Context), guardado en localStorage.
+// Carrito global (Context), guardado en localStorage
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { COSTO_ENVIO, MONTO_ENVIO_GRATIS } from "../datos/reglasEnvio";
@@ -7,7 +7,7 @@ const CLAVE_CARRITO = "huertohogar.carrito";
 
 const CarritoContext = createContext(null);
 
-// Si el dato guardado esta danado, parte con el carrito vacio.
+// Si el dato guardado esta danado, parte con el carrito vacio
 function leerCarritoGuardado() {
     try {
         const guardado = localStorage.getItem(CLAVE_CARRITO);
@@ -22,7 +22,7 @@ function leerCarritoGuardado() {
 export function CarritoProvider({ children }) {
     const [lineas, setLineas] = useState(leerCarritoGuardado);
 
-    // Guarda el carrito en el navegador cada vez que cambia.
+    // Guarda el carrito en el navegador cada vez que cambia
     useEffect(() => {
         try {
             localStorage.setItem(CLAVE_CARRITO, JSON.stringify(lineas));
@@ -31,7 +31,7 @@ export function CarritoProvider({ children }) {
         }
     }, [lineas]);
 
-    // Suma la cantidad sin pasar del stock.
+    // Suma la cantidad sin pasar del stock
     function agregar(producto, cantidad = 1) {
         setLineas((actuales) => {
             const existente = actuales.find((linea) => linea.codigo === producto.codigo);
@@ -62,7 +62,7 @@ export function CarritoProvider({ children }) {
         });
     }
 
-    // Bajo 1 se quita el producto.
+    // Bajo 1 se quita el producto
     function cambiarCantidad(codigo, cantidad) {
         const numero = Number(cantidad);
 
@@ -88,7 +88,7 @@ export function CarritoProvider({ children }) {
         setLineas([]);
     }
 
-    // useMemo: recalcula los totales solo si cambian las lineas.
+    // useMemo: recalcula los totales solo si cambian las lineas
     const totales = useMemo(() => {
         const subtotal = lineas.reduce((suma, linea) => suma + linea.precio * linea.cantidad, 0);
         const envio = subtotal === 0 || subtotal >= MONTO_ENVIO_GRATIS ? 0 : COSTO_ENVIO;
@@ -109,7 +109,7 @@ export function CarritoProvider({ children }) {
     return <CarritoContext.Provider value={valor}>{children}</CarritoContext.Provider>;
 }
 
-// Hook para usar el carrito desde cualquier componente.
+// Hook para usar el carrito desde cualquier componente
 export function useCarritoContexto() {
     const contexto = useContext(CarritoContext);
 

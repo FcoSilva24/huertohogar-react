@@ -1,4 +1,4 @@
-// Una fila del carrito: cantidad y boton para quitar.
+// Una fila del carrito: cantidad y boton para quitar
 
 import { formatearPrecio } from "../../utilidades/validaciones";
 import "./FilaCarrito.css";
@@ -6,7 +6,7 @@ import "./FilaCarrito.css";
 function FilaCarrito({ linea, onCambiarCantidad, onEliminar }) {
     const subtotal = linea.precio * linea.cantidad;
 
-    // Campo vacio mientras escribe: no se quita el producto.
+    // Campo vacio mientras escribe: no se quita el producto
     function manejarCambio(evento) {
         const valor = evento.target.value;
 

@@ -1,4 +1,4 @@
-// Rutas de la app. RutaProtegida cuida las privadas (con o sin roles).
+// Rutas de la app; RutaProtegida cuida las privadas (con o sin roles)
 
 import { Routes, Route, Navigate } from "react-router-dom";
 

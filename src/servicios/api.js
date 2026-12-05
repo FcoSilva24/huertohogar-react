@@ -1,11 +1,11 @@
 // Todas las llamadas al backend pasan por pedir():
-// arma la URL, agrega el token, lo renueva si vencio (401) y maneja los errores.
+// arma la URL, agrega el token, lo renueva si vencio (401) y maneja los errores
 
 import { leerTokens, guardarTokens, borrarTokens } from "./tokens";
 
 export const URL_API = import.meta.env.VITE_API_URL ?? "http://localhost:8080/api/v1";
 
-// SesionContext escucha este evento para cerrar la sesion.
+// SesionContext escucha este evento para cerrar la sesion
 export const EVENTO_SESION_EXPIRADA = "huertohogar:sesion-expirada";
 
 export class ErrorApi extends Error {
@@ -16,7 +16,7 @@ export class ErrorApi extends Error {
     }
 }
 
-// Varias peticiones con 401 a la vez comparten una sola renovacion.
+// Varias peticiones con 401 a la vez comparten una sola renovacion
 let renovacionEnCurso = null;
 
 function renovarTokens() {
@@ -46,7 +46,7 @@ function renovarTokens() {
     return renovacionEnCurso;
 }
 
-// pedir(ruta, { metodo, cuerpo, conToken }): devuelve el JSON o null.
+// pedir(ruta, { metodo, cuerpo, conToken }): devuelve el JSON o null
 export async function pedir(
     ruta,
     { metodo = "GET", cuerpo, conToken = true, reintentar = true } = {}
@@ -75,7 +75,7 @@ export async function pedir(
         );
     }
 
-    // 401: renueva el token una vez y repite la peticion.
+    // 401: renueva el token una vez y repite la peticion
     if (respuesta.status === 401 && tokens?.refreshToken && reintentar) {
         if (await renovarTokens()) {
             return pedir(ruta, { metodo, cuerpo, conToken, reintentar: false });

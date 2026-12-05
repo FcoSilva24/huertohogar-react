@@ -1,4 +1,4 @@
-// Valida el formulario y hace el login en el backend (POST /api/v1/auth/login).
+// Valida el formulario y hace el login en el backend (POST /api/v1/auth/login)
 
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
@@ -20,7 +20,7 @@ export function useLogin() {
 
     const formulario = useFormulario({ correo: "", contrasena: "" }, REGLAS);
 
-    // Si vino desde una ruta protegida, vuelve a ella despues del login.
+    // Si vino desde una ruta protegida, vuelve a ella despues del login
     const desde = ubicacion.state?.desde;
 
     async function enviar(evento) {

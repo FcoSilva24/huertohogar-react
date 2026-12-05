@@ -1,4 +1,4 @@
-// Tarjeta de un producto del catalogo.
+// Tarjeta de un producto del catalogo
 
 import { useEffect, useState } from "react";
 import { formatearPrecio } from "../../utilidades/validaciones";
@@ -8,7 +8,7 @@ function TarjetaProducto({ producto, onAgregar }) {
     const [agregado, setAgregado] = useState(false);
     const sinStock = producto.stock <= 0;
 
-    // Vuelve al texto original a los 1,2 s; el return limpia el temporizador.
+    // Vuelve al texto original a los 1,2 s; el return limpia el temporizador
     useEffect(() => {
         if (!agregado) {
             return;

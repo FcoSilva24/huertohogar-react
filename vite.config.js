@@ -7,7 +7,7 @@ export default defineConfig({
         port: 5173,
         open: true
     },
-    // preview: reenvia /api al backend local, igual que Nginx en AWS.
+    // preview: reenvia /api al backend local, igual que Nginx en AWS
     preview: {
         port: 4173,
         proxy: {
@@ -23,7 +23,8 @@ export default defineConfig({
             provider: "v8",
             reporter: ["text", "html"],
             include: ["src/**/*.{js,jsx}"],
-            exclude: ["src/main.jsx", "src/test/**"]
+            // Se mide el codigo de la app, no las pruebas
+            exclude: ["src/main.jsx", "src/test/**", "src/**/*.test.{js,jsx}"]
         }
     }
 });

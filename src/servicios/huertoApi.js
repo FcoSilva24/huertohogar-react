@@ -1,4 +1,4 @@
-// Una funcion por endpoint del backend (ver Swagger).
+// Una funcion por endpoint del backend (ver Swagger)
 
 import { pedir } from "./api";
 
@@ -24,7 +24,7 @@ export const categoriasApi = {
 };
 
 export const pedidosApi = {
-    // Solo viajan codigo y cantidad: el precio lo pone el backend.
+    // Solo viajan codigo y cantidad: el precio lo pone el backend
     crear: (lineas) =>
         pedir("/pedidos", {
             metodo: "POST",

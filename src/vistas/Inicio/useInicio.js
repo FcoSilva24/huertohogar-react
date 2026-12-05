@@ -1,4 +1,4 @@
-// Productos destacados (los 4 primeros) y agregar al carrito.
+// Productos destacados (los 4 primeros) y agregar al carrito
 
 import { useMemo } from "react";
 import { useProductos } from "../../utilidades/useProductos";
