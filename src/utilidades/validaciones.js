@@ -1,4 +1,4 @@
-// Funciones puras: devuelven el mensaje de error o null.
+// Funciones puras: devuelven el mensaje de error o null
 
 export const DOMINIOS_PERMITIDOS = ["@duoc.cl", "@profesor.duoc.cl", "@gmail.com"];
 
@@ -14,7 +14,7 @@ export function validarTexto(valor, etiqueta, largoMaximo) {
     return null;
 }
 
-// Solo @duoc.cl, @profesor.duoc.cl y @gmail.com.
+// Solo @duoc.cl, @profesor.duoc.cl y @gmail.com
 export function validarCorreo(valor) {
     const texto = String(valor ?? "")
         .trim()
@@ -81,7 +81,7 @@ export function validarSeleccion(valor, etiqueta) {
     return String(valor ?? "").trim() === "" ? `Elige ${etiqueta}.` : null;
 }
 
-// Revisa todo el formulario y devuelve un objeto con los errores.
+// Revisa todo el formulario y devuelve un objeto con los errores
 export function validarFormulario(valores, reglas) {
     const errores = {};
 

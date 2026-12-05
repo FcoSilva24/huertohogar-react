@@ -1,4 +1,4 @@
-// Campo de formulario con etiqueta y mensaje de error.
+// Campo de formulario con etiqueta y mensaje de error
 
 import "./CampoTexto.css";
 
@@ -16,7 +16,7 @@ function CampoTexto({
     autoComplete,
     placeholder
 }) {
-    // Se marca en rojo solo despues de que el usuario salio del campo.
+    // Se marca en rojo solo despues de que el usuario salio del campo
     const mostrarError = Boolean(tocado && error);
     const mostrarValido = Boolean(tocado && !error && valor);
 

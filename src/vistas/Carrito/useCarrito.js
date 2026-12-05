@@ -1,4 +1,4 @@
-// Finalizar compra crea el pedido en el backend (POST /api/v1/pedidos).
+// Finalizar compra crea el pedido en el backend (POST /api/v1/pedidos)
 
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
@@ -24,7 +24,7 @@ export function useCarrito() {
             return;
         }
 
-        // Comprar exige sesion: va al login y despues vuelve aqui.
+        // Comprar exige sesion: va al login y despues vuelve aqui
         if (!usuario) {
             navegar("/login", { state: { desde: "/carrito" } });
             return;

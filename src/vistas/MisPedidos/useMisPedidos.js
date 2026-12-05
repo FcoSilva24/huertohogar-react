@@ -1,4 +1,4 @@
-// todos = true: pedidos de todos los clientes (ADMINISTRADOR y VENDEDOR).
+// todos = true: pedidos de todos los clientes (ADMINISTRADOR y VENDEDOR)
 
 import { useEffect, useState } from "react";
 import { pedidosApi } from "../../servicios/huertoApi";

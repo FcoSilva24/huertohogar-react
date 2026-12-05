@@ -1,4 +1,4 @@
-// Filtra por categoria y busqueda en memoria, sin volver a pedir al backend.
+// Filtra por categoria y busqueda en memoria, sin volver a pedir al backend
 
 import { useEffect, useMemo, useState } from "react";
 import { useProductos } from "../../utilidades/useProductos";
@@ -15,7 +15,7 @@ export function useCatalogo() {
     const [categoria, setCategoria] = useState("todas");
     const [busqueda, setBusqueda] = useState("");
 
-    // Las categorias se piden una vez.
+    // Las categorias se piden una vez
     useEffect(() => {
         categoriasApi
             .listar()
@@ -28,7 +28,7 @@ export function useCatalogo() {
             .catch(() => setCategorias([TODAS]));
     }, []);
 
-    // useMemo: refiltra solo si cambian los productos, la categoria o la busqueda.
+    // useMemo: refiltra solo si cambian los productos, la categoria o la busqueda
     const productosFiltrados = useMemo(() => {
         const texto = busqueda.trim().toLowerCase();
 

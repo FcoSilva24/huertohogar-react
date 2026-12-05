@@ -7,8 +7,8 @@
 
 /*
    La version anterior usaba position: absolute, lo que sacaba la
-   caja del flujo de la pagina. Aqui se centra con margin, que
-   funciona bien en cualquier tamano de pantalla.
+   caja del flujo de la pagina; aqui se centra con margin, que
+   funciona bien en cualquier tamano de pantalla
 */
 .sctLogin {
     border: 1px solid #e0dcd3;

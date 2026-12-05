@@ -1,4 +1,4 @@
-// Monta la app en #root con la sesion y el carrito disponibles para todos.
+// Monta la app en #root con la sesion y el carrito disponibles para todos
 
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";

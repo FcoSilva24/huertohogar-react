@@ -1,4 +1,4 @@
-// Los mismos datos que carga DatosIniciales.java.
+// Los mismos datos que carga DatosIniciales.java
 
 export const CATEGORIAS_PRUEBA = [
     { codigo: "frutas", nombre: "Frutas Frescas" },

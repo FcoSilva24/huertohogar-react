@@ -1,5 +1,5 @@
-// Guarda los tokens en localStorage para que la sesion siga al recargar.
-// No se guarda la contrasena ni el rol: el rol siempre lo confirma el backend.
+// Guarda los tokens en localStorage para que la sesion siga al recargar
+// No se guarda la contrasena ni el rol: el rol siempre lo confirma el backend
 
 export const CLAVE_TOKENS = "huertohogar.tokens";
 

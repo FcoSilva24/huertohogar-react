@@ -1,4 +1,4 @@
-// Hook reutilizable: valores, errores y campos tocados de un formulario.
+// Hook reutilizable: valores, errores y campos tocados de un formulario
 
 import { useState } from "react";
 import { validarFormulario } from "./validaciones";
@@ -23,7 +23,7 @@ export function useFormulario(valoresIniciales, reglas) {
         const nuevosErrores = validarFormulario(valores, reglas);
         setErrores(nuevosErrores);
 
-        // Marca todo como tocado para mostrar todos los errores.
+        // Marca todo como tocado para mostrar todos los errores
         const todosTocados = {};
         Object.keys(reglas).forEach((campo) => {
             todosTocados[campo] = true;

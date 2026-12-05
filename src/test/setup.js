@@ -1,9 +1,9 @@
 import "@testing-library/jest-dom";
 import { afterEach, beforeEach, vi } from "vitest";
 import { cleanup } from "@testing-library/react";
-import { crearFetchFalso } from "./apiFalsa";
+import { crearFetchSimulado } from "./apiSimulada";
 
-// Node 25+ trae su propio localStorage y tapa el de jsdom: se usa uno en memoria.
+// Node 25+ trae su propio localStorage y tapa el de jsdom: se usa uno en memoria
 function crearAlmacen() {
     let datos = new Map();
     return {
@@ -40,9 +40,9 @@ for (const nombre of ["localStorage", "sessionStorage"]) {
     }
 }
 
-// Antes de cada prueba, fetch se reemplaza por la API falsa.
+// Antes de cada prueba, fetch se reemplaza por la API simulada (mock)
 beforeEach(() => {
-    vi.stubGlobal("fetch", crearFetchFalso());
+    vi.stubGlobal("fetch", crearFetchSimulado());
 });
 
 afterEach(() => {

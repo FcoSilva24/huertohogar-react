@@ -1,5 +1,5 @@
-// Protege una vista: espera la sesion, pide login o revisa el rol.
-// La seguridad real esta en el backend (401/403).
+// Protege una vista: espera la sesion, pide login o revisa el rol
+// La seguridad real esta en el backend (401/403)
 
 import { Link, Navigate, useLocation } from "react-router-dom";
 import { useSesion } from "../../contexto/SesionContext";

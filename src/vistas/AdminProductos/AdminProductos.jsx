@@ -1,4 +1,4 @@
-// Panel del catalogo: el ADMINISTRADOR crea, edita y elimina; el VENDEDOR solo mira.
+// Panel del catalogo: el ADMINISTRADOR crea, edita y elimina; el VENDEDOR solo mira
 
 import CampoTexto from "../../componentes/CampoTexto/CampoTexto";
 import { formatearPrecio } from "../../utilidades/validaciones";
@@ -52,7 +52,7 @@ function AdminProductos() {
                     <form onSubmit={guardar} noValidate>
                         <div className="row">
                             <div className="col-md-3">
-                                {/* El codigo es la llave primaria: no se edita. */}
+                                {/* El codigo es la llave primaria: no se edita */}
                                 <fieldset disabled={Boolean(codigoEditando)}>
                                     <CampoTexto
                                         {...propsCampo("codigo")}

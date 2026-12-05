@@ -83,7 +83,7 @@ src/
 │   ├── validaciones.js       Reglas de validación (funciones puras)
 │   ├── useFormulario.js      Hook propio que maneja cualquier formulario
 │   └── useProductos.js       Hook que trae el catálogo desde la API
-└── test/                     Configuración de Vitest y API falsa para las pruebas
+└── test/                     Configuración de Vitest y API simulada (mock) para las pruebas
 ```
 
 ## Qué corresponde a qué
@@ -136,7 +136,7 @@ aplica la paleta y las tipografías del caso.
 
 Vitest + Testing Library + jsdom, configurados en `vite.config.js` y `src/test/setup.js`.
 
-Las pruebas no llaman al backend real: `src/test/apiFalsa.js` reemplaza a `fetch` y responde como
+Las pruebas no llaman al backend real: `src/test/apiSimulada.js` reemplaza a `fetch` y responde como
 lo haría la API, con los mismos datos de prueba. Así se pueden correr sin Spring Boot ni MySQL.
 `RutaProtegida.test.jsx` comprueba las restricciones por rol y la persistencia de la sesión.
 
